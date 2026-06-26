@@ -1,0 +1,59 @@
+/* ============================================
+   VARIABLES GLOBALES - Aprende Jugando
+   Paleta inspirada en Duolingo / Kahoot / ABCmouse
+   ============================================ */
+:root {
+    /* Paleta principal (obligatoria) */
+    --color-indigo: #4F46E5;
+    --color-green: #22C55E;
+    --color-amber: #F59E0B;
+    --color-pink: #EC4899;
+    --color-cyan: #06B6D4;
+
+    /* Variantes claras/oscuras para hover y fondos */
+    --color-indigo-dark: #3730A3;
+    --color-indigo-light: #818CF8;
+    --color-green-dark: #15803D;
+    --color-amber-dark: #B45309;
+    --color-pink-dark: #BE185D;
+    --color-cyan-dark: #0E7490;
+
+    /* Neutros */
+    --color-bg: #F7F8FC;
+    --color-bg-card: #FFFFFF;
+    --color-text: #241F49;
+    --color-text-soft: #6B6791;
+    --color-border: #E7E5F7;
+
+    /* Estados */
+    --color-success: var(--color-green);
+    --color-error: #EF4444;
+
+    /* Tipografía: display redondeada + cuerpo legible */
+    --font-display: 'Baloo 2', 'Comic Sans MS', system-ui, sans-serif;
+    --font-body: 'Nunito', system-ui, -apple-system, sans-serif;
+
+    /* Radios y sombras (estilo juguete/burbuja) */
+    --radius-sm: 12px;
+    --radius-md: 20px;
+    --radius-lg: 28px;
+    --radius-pill: 999px;
+
+    --shadow-sm: 0 4px 10px rgba(36, 31, 73, 0.08);
+    --shadow-md: 0 10px 24px rgba(36, 31, 73, 0.12);
+    --shadow-lg: 0 18px 40px rgba(36, 31, 73, 0.18);
+    --shadow-pop: 0 6px 0 rgba(0, 0, 0, 0.15);
+
+    --transition-fast: 0.18s ease;
+    --transition-base: 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+    --sidebar-width: 250px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+    }
+}

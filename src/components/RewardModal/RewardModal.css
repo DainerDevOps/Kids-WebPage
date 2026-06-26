@@ -1,0 +1,61 @@
+.reward-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(36, 31, 73, 0.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 200;
+    padding: 20px;
+    overflow: hidden;
+}
+
+.confetti-layer {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.confetti-piece {
+    position: absolute;
+    top: 0;
+    width: 10px;
+    height: 16px;
+    border-radius: 3px;
+}
+
+.reward-card {
+    position: relative;
+    background: var(--color-bg-card);
+    border-radius: var(--radius-lg);
+    padding: 36px 32px;
+    max-width: 380px;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    box-shadow: var(--shadow-lg);
+}
+
+.reward-medal {
+    font-size: 4rem;
+    line-height: 1;
+}
+
+.reward-card h2 {
+    font-size: 1.4rem;
+    color: var(--color-text);
+}
+
+.reward-card p {
+    color: var(--color-text-soft);
+    font-size: 1rem;
+}
+
+.reward-levelup {
+    color: var(--color-amber-dark);
+    font-weight: 800;
+    font-family: var(--font-display);
+}
